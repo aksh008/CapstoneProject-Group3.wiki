@@ -2,7 +2,7 @@ Welcome to the CapstoneProject-Group3 wiki!
 
 # CapstoneProject-Group3
 # Project Name :  Plant Disease Detection
-# Harit Bot
+# Harit Bot - https://haritbot.com/
 
 Capstone Project for AIMLOps by Group 3 , Plant Disease Detection.
  
