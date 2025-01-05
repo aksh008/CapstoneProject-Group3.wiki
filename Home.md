@@ -2,7 +2,7 @@ Welcome to the CapstoneProject-Group3 wiki!
 
 # CapstoneProject-Group3
 # Project Name :  Plant Disease Detection
-# Harit Bot - https://haritbot.com/
+# Harit Bot - www.haritbot.com/
 
 Capstone Project for AIMLOps by Group 3 , Plant Disease Detection.
  
@@ -11,11 +11,13 @@ Capstone Project for AIMLOps by Group 3 , Plant Disease Detection.
 
 ### High level Architecture
 
-![image](https://github.com/user-attachments/assets/5cff3bb9-7e88-434c-8d6d-2c932fc145d6)
+<img width="563" alt="Architecture-HaritBot" src="https://github.com/user-attachments/assets/b84ddda3-d5f3-492f-9a11-6fd96b1e9955" />
+
 
 ### Model Training Testing Pipeline flow
 
-![image](https://github.com/user-attachments/assets/8ff644f0-50c3-46d4-bde0-c91f45560e1d)
+
+![CICD-FLow](https://github.com/user-attachments/assets/96665d4c-45e7-4fcd-957c-9d6e242b8226)
 
 
 #### Steps to run app on local dev box :
