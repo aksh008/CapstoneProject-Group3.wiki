@@ -61,7 +61,14 @@ Capstone Project for AIMLOps by Group 3 , Plant Disease Detection.
 3. In the API workspace section, Access Key and secret details should be present if not create new credentials
 4. Copy these keys and update configuration mentioned in previous step
 
-##### TODO
+#### Steps to upload Data set
+Clone the repo.
+
+upload the new image in Dataset folder in Harit Model Folder.
+Ensure to upload in the respective Train, Test, Validate folder with correct nomenclature.
+Image should be of .JPG, .PNG type.
+Image Name Nomenclature must be- **{Plant Name}_{Disease Name}  or {Plant Name}_{Healthy} **
+
 1. Think about retraining plan - based on data set changes or user feedback
 2. Local language support in UI
 
